@@ -1,15 +1,7 @@
 import React from "react";
-
+import { doctors } from "../data";
 function Doctors() {
   console.log("Doctors Component Rendered");
-
-  const doctors = [
-    "Dr. Raj",
-    "Dr. Priya",
-    "Dr. Kumar",
-    "Dr. Arjun",
-    "Dr. Meena"
-  ];
 
   return (
     <div>
